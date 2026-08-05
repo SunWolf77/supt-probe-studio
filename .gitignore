@@ -1,0 +1,30 @@
+node_modules/
+.vercel/
+dist/
+.output/
+.nitro/
+.tanstack/
+.wxt/
+*.local
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+/tmp/
+tmp/
+.cache/
+coverage/
+playwright-report/
+test-results/
+# local agent / sandbox noise
+artifacts/
+attachments/
+screenshots/
+project_memory.md
+AGENTS.md
+AGENTS.project.md
+.grok/
+# rebuildable
+notion-package.tar.gz
+data/odlyzko/

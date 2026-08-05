@@ -1,0 +1,23 @@
+Name,Family,Status,Claim,d_ij,|U|,Delta_floor,Expected_regime,Source,Note,Runnable,Tags,Branch,Vacuum_floor
+Odlyzko zeta zeros (published anchor),Number theory,Anchor,Measurement,3.6125,0.0269,0.0,VACUUM,SUPT Zeta Anchor · Odlyzko zeros6 · alt branch,Canonical vacuum floor — maximal structured disorder on 2e6 unfolded zeros.,No,"zeta, GUE, floor, anchor",alternate,3.6125
+Odlyzko zeta zeros (independent recompute),Number theory,Anchor,Independent recompute,3.6184,0.026825,0.0059,VACUUM,Studio · Stirling θ unfold · geometric |U|,"Δ ≈ +0.16% vs published. Same operator, public zeros.",No,"zeta, recompute, floor",alternate,3.6125
+GUE eigenvalue spacings,Random matrix,Measured,Paper report,3.6125,,0.0,VACUUM,Bohigas–Giannoni–Schmit (paper catalogue),RMT nearest-neighbor law at same vacuum address as zeta.,No,"GUE, RMT",alternate,3.6125
+GUE-like spacings (live Wigner),Random matrix,Surrogate,Synthetic / live,,,,VACUUM,Studio generator · Wigner inverse-CDF,Browser surrogate for zeta floor.,Yes,"GUE, live, surrogate",alternate,3.6125
+"Detrended prime gaps (1M, OEIS)",Number theory,Measured,Paper report,3.3844,0.0282,-0.2281,SUB_FLOOR,SUPT Zeta Anchor §4.2,6.3% below floor after detrending — residual arithmetic structure.,No,"primes, detrend",alternate,3.6125
+Detrended prime-like walk (live),Number theory,Surrogate,Synthetic / live,,,,SUB_FLOOR,Studio generator · local mean-gap detrend,Synthetic — not OEIS million; regime feel only.,Yes,"primes, live, surrogate",alternate,3.6125
+Raw prime gaps (1M),Number theory,Control,Null control,27.04,,23.4275,,SUPT Zeta Anchor §4.3,No separation vs shuffle — mean dominates until detrend.,No,"primes, null, control",alternate,3.6125
+Random-lattice SVP baseline,Number theory,Measured,Paper report,3.61,0.027,-0.0025,VACUUM,SUPT Zeta Anchor §4.2,Cryptographic lattice baseline at the floor.,No,"lattice, SVP",alternate,3.6125
+Tong–Choi 4-currency MNLP,Markets,Measured,Paper report,3.61,,-0.0025,VACUUM,ICML 2019 · independent,Independent finance result lands on the floor.,No,"markets, MNLP, independent",alternate,3.6125
+4-currency MNLP series,Markets,Pending,Pending series,,,,,Pending · Tong & Choi (2019) reconstruction,Slot reserved for reconstructed series.,No,"markets, pending",,3.6125
+Normal hemoglobin baseline (2HHB),Biology,Measured,Paper report,3.618,0.027,0.0055,VACUUM,SUPT Zeta Anchor §4.2,Biological baseline at the floor.,No,"biology, 2HHB",alternate,3.6125
+2HHB structure series,Biology,Pending,Pending series,,,,,Pending · PDB 2HHB derived sequence,Slot reserved for structure series.,No,"biology, pending, 2HHB",,3.6125
+SHA-256 pre-hash bytes,Crypto null,Control,Null control,5.05,,1.4375,,SUPT Zeta Anchor §4.3,"True random overshoots floor. Null, not vacuum.",No,"crypto, null, overshoot",alternate,3.6125
+Exponential noise (live null),Crypto null,Surrogate,Synthetic / live,,,,,Studio generator · pure exponential gaps,Unstructured null control.,Yes,"null, live, noise",alternate,3.6125
+Collatz trajectories,Recursive null,Control,Null control,,,,,SUPT Zeta Anchor §4.3,No benchmark separation.,No,"collatz, null",alternate,3.6125
+Pantheon+SH0ES standalone,Cosmology null,Control,Null control,3.89,,0.2775,,SUPT Zeta Anchor §4.3,Passive tracer; pre-specified null.,No,"cosmology, null",alternate,3.6125
+Coherent lattice,Synthetic,Live demo,Synthetic / live,,,,COHERENCE,Studio generator · arithmetic progression,Exact constant gaps → COHERENCE.,Yes,"live, coherence, control",alternate,3.6125
+Clutch oscillator,Synthetic,Live demo,Synthetic / live,,,,CLUTCH,Studio generator · sinusoidal gap drift,Regulated phase slip at edge of chaos.,Yes,"live, clutch",alternate,3.6125
+Residual structure,Synthetic,Live demo,Synthetic / live,,,,SUB_FLOOR,Studio generator · Gaussian + cluster,Disordered with residual structure.,Yes,"live, subfloor",alternate,3.6125
+Prime-like walk (raw flavor),Synthetic,Live demo,Synthetic / live,,,,SUB_FLOOR,Studio generator · log-growing mean gap,Primes-flavored walk without full OEIS detrend.,Yes,"live, primes",alternate,3.6125
+Gaussian gap noise,Synthetic,Live demo,Synthetic / live,,,,,Studio generator · IID Gaussian gaps,Disordered control.,Yes,"live, noise",alternate,3.6125
+Free-space impedance Z₀ signature,Synthetic,Measured,Paper report,1.7851,,-1.8274,CLUTCH,Jauncey & Langsdorf · SUPT domain catalogue,377 Ω free-space constant near clutch-band address.,No,"377, Z0, medium",alternate,3.6125

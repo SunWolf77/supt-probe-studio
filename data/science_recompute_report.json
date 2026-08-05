@@ -1,0 +1,67 @@
+[
+  {
+    "id": "2hhb_ca_cum",
+    "file": "series_2hhb_ca_cum.json",
+    "method": "PDB 2HHB CA atoms ordered by chain/resseq; consecutive same-chain Euclidean distances; cumulative path as sequence",
+    "n": 571,
+    "tailN": 114,
+    "dij": 4.12030911279667,
+    "absU": 0.016239493830667757,
+    "muArith": 0.030643024874249993,
+    "meanC": -0.027390823263262247,
+    "regime": "VACUUM",
+    "deltaFromFloor": 0.5078091127966697
+  },
+  {
+    "id": "collatz_stopping",
+    "file": "series_collatz_stopping.json",
+    "method": "Collatz stopping times for n=2..5001 as gaps; cumulative path",
+    "n": 5001,
+    "tailN": 1000,
+    "dij": 2.0578572934310873,
+    "absU": 0.1277273591452212,
+    "muArith": 0.1576598277600176,
+    "meanC": 0.06538406203682992,
+    "regime": "SUB_FLOOR",
+    "deltaFromFloor": -1.5546427065689126
+  },
+  {
+    "id": "primes_20k",
+    "file": "series_primes_20k.json",
+    "method": "First 20,000 primes as ordered sequence (raw). Detrend: local mean-gap normalize then cumsum.",
+    "n": 20000,
+    "tailN": 3999,
+    "dij": 2.978909659926735,
+    "absU": 0.050848245530386166,
+    "muArith": 0.06835081308304432,
+    "meanC": 0.068364097993121,
+    "regime": "SUB_FLOOR",
+    "deltaFromFloor": -0.633590340073265
+  },
+  {
+    "id": "primes_20k_detrend",
+    "file": "series_primes_20k_detrend.json",
+    "method": "First 20k primes; gaps / rolling mean gap (window 100); cumulative",
+    "n": 20000,
+    "tailN": 3999,
+    "dij": 2.528539025715297,
+    "absU": 0.07977548512142961,
+    "muArith": 0.09652748545184218,
+    "meanC": 0.06636800846211281,
+    "regime": "SUB_FLOOR",
+    "deltaFromFloor": -1.083960974284703
+  },
+  {
+    "id": "sha256_chain",
+    "file": "series_sha256.json",
+    "method": "SHA-256 hash chain; successive 32-bit fractions as gaps; cumulative",
+    "n": 2001,
+    "tailN": 400,
+    "dij": 2.3327382223678486,
+    "absU": 0.09702969412088625,
+    "muArith": 0.10248067658269416,
+    "meanC": -0.10841014622355379,
+    "regime": "SUB_FLOOR",
+    "deltaFromFloor": -1.2797617776321513
+  }
+]
